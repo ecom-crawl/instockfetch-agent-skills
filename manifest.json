@@ -1,0 +1,15 @@
+{
+  "name": "instockfetch-agent-skills",
+  "version": "1.0.0",
+  "description": "Target product, price and store stock research through InStockFetch",
+  "homepage": "https://instockfetch.com",
+  "repository": "https://github.com/ecom-crawl/instockfetch-agent-skills",
+  "license": "MIT",
+  "skills": [
+    {
+      "name": "target-data",
+      "path": "skills/target-data",
+      "description": "Check Target store stock near a ZIP, product prices and details, search, reviews and stores."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+interface:
+  display_name: "InStockFetch Target Data"
+  short_description: "Check Target stock and prices with InStockFetch"
+  default_prompt: "Use $target-data to check this Target product with a bounded request budget."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "instockfetch"
+      description: "InStockFetch Target product and store stock data"
+      transport: "streamable_http"
+      url: "https://instockfetch.com/api/mcp"
+policy:
+  allow_implicit_invocation: true
